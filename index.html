@@ -3,41 +3,36 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Ghani Abadelia — Full-Stack &amp; Flutter Developer Portfolio</title>
+  <title>Abadelia M. Abdelghani — Developer &amp; Video Editor</title>
   <meta
     name="description"
-    content="Portfolio of Mohammed Abdelghani Abadelia — Computer Science student at the University of Genoa, Italy. Custom websites, Flutter mobile apps, real-time APIs, and video editing."
+    content="Mohammed Abdelghani Abadelia — Computer Science student at the University of Genoa. Websites, Flutter mobile apps, backend APIs, and video editing on demand."
   />
-  <meta name="theme-color" content="#090d16" />
+  <meta name="theme-color" content="#111110" />
 
-  <!-- Fonts: Plus Jakarta Sans (Latin), Cairo (Arabic), JetBrains Mono (Code) -->
+  <!-- Editorial Type Pairing: Instrument Serif + Inter + IBM Plex Mono + Cairo (AR) -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&display=swap"
     rel="stylesheet"
   />
 
   <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
-  <!-- Ambient Background -->
-  <div class="bg-grid" aria-hidden="true"></div>
-  <div class="bg-glow bg-glow--one" aria-hidden="true"></div>
-  <div class="bg-glow bg-glow--two" aria-hidden="true"></div>
-
-  <!-- Navigation Header -->
+  <!-- Header -->
   <header class="site-header" id="top">
     <div class="container header-inner">
-      <a href="#top" class="brand" aria-label="Ghani Abadelia Home">
-        <span class="brand-dot" aria-hidden="true"></span>
-        <span class="brand-text">Ghani<span class="brand-accent">.</span></span>
+      <a href="#top" class="brand" aria-label="Abadelia home">
+        <span class="brand-mark">Abadelia</span>
+        <span class="brand-sub">Genoa, IT</span>
       </a>
 
       <nav class="nav-links" id="nav-links" aria-label="Primary navigation">
         <a href="#services" data-i18n="nav.services">Services</a>
-        <a href="#projects" data-i18n="nav.projects">Projects</a>
-        <a href="#skills" data-i18n="nav.skills">Skills</a>
+        <a href="#projects" data-i18n="nav.projects">Work</a>
+        <a href="#skills" data-i18n="nav.skills">Stack</a>
         <a href="#about" data-i18n="nav.about">About</a>
         <a href="#contact" class="nav-cta" data-i18n="nav.contact">Contact</a>
       </nav>
@@ -53,10 +48,6 @@
             aria-expanded="false"
             aria-label="Switch language"
           >
-            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
-              <circle cx="12" cy="12" r="9"></circle>
-              <path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"></path>
-            </svg>
             <span id="current-lang-label">EN</span>
             <svg class="icon icon-xs chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
               <polyline points="6 9 12 15 18 9"></polyline>
@@ -78,11 +69,11 @@
           aria-label="Toggle color theme"
           title="Toggle color theme"
         >
-          <svg class="icon icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+          <svg class="icon icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
             <circle cx="12" cy="12" r="4"></circle>
             <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
           </svg>
-          <svg class="icon icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+          <svg class="icon icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
             <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
           </svg>
         </button>
@@ -95,12 +86,11 @@
           aria-label="Toggle navigation menu"
           aria-expanded="false"
         >
-          <svg class="icon icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
-            <line x1="4" y1="7" x2="20" y2="7"></line>
-            <line x1="4" y1="12" x2="20" y2="12"></line>
-            <line x1="4" y1="17" x2="20" y2="17"></line>
+          <svg class="icon icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <line x1="4" y1="8" x2="20" y2="8"></line>
+            <line x1="4" y1="16" x2="20" y2="16"></line>
           </svg>
-          <svg class="icon icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
+          <svg class="icon icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
             <line x1="18" y1="6" x2="6" y2="18"></line>
             <line x1="6" y1="6" x2="18" y2="18"></line>
           </svg>
@@ -110,281 +100,194 @@
   </header>
 
   <main>
-    <!-- Hero Section -->
-    <section class="hero section">
-      <div class="container hero-grid">
-        <div class="hero-content reveal">
-          <div class="status-badge">
-            <span class="pulse-dot" aria-hidden="true"></span>
-            <span data-i18n="hero.badge">Available for freelance projects</span>
-          </div>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-layout">
+        <div class="hero-main">
+          <p class="eyebrow" data-i18n="hero.badge">Independent developer &amp; video editor — Genoa, Italy</p>
 
           <h1 class="hero-title">
-            <span data-i18n="hero.greeting">Hi, I'm</span>
-            <span class="gradient-text">Ghani Abadelia</span>
+            <span data-i18n="hero.greeting">I build</span>
+            <em class="serif-accent" data-i18n="hero.role">websites, mobile apps, and video edits</em>
+            <span data-i18n="hero.roleEnd">that actually ship.</span>
           </h1>
 
-          <p class="hero-role" data-i18n="hero.role">
-            Full-Stack Web &amp; Flutter Mobile Developer
-          </p>
-
           <p class="hero-desc" data-i18n="hero.description">
-            Computer Science student at the University of Genoa, Italy. Tell me your idea and I turn it into a fast website, a cross-platform mobile app, or a polished video edit—built to order for online and freelance clients.
+            Mohammed Abdelghani Abadelia — Computer Science student at the University of Genoa. Send me your idea or brief and I turn it into a working web platform, Flutter app, backend API, or clean cut video.
           </p>
 
           <div class="hero-actions">
             <a href="#projects" class="btn btn-primary">
-              <span data-i18n="hero.ctaProjects">View My Projects</span>
-              <svg class="icon icon-sm rtl-flip" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                <line x1="5" y1="12" x2="19" y2="12"></line>
-                <polyline points="12 5 19 12 12 19"></polyline>
-              </svg>
+              <span data-i18n="hero.ctaProjects">Selected work</span>
+              <span class="arrow rtl-flip" aria-hidden="true">→</span>
             </a>
-            <a href="#contact" class="btn btn-secondary" data-i18n="hero.ctaHire">
-              Let's Work Together
-            </a>
-            <a href="cv.html" target="_blank" rel="noopener" class="btn btn-ghost">
-              <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
-                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
-                <polyline points="14 2 14 8 20 8"></polyline>
-                <line x1="16" y1="13" x2="8" y2="13"></line>
-                <line x1="16" y1="17" x2="8" y2="17"></line>
-              </svg>
-              <span data-i18n="hero.ctaCv">CV</span>
-            </a>
-            <a href="https://github.com/abdelghani0906" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">
-              <svg class="icon icon-sm" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                <path d="M12 .5a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58v-2.04c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.33-1.76-1.33-1.76-1.09-.75.08-.73.08-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.84 2.81 1.31 3.49 1 .11-.78.42-1.31.76-1.61-2.66-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6.01 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.62-5.48 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.69.82.58A12 12 0 0 0 12 .5z"></path>
-              </svg>
-              <span>GitHub</span>
-            </a>
-          </div>
-
-          <div class="hero-stats">
-            <div class="stat-item">
-              <span class="stat-value">17.45/20</span>
-              <span class="stat-label" data-i18n="hero.statBac">Bac Honors (1st Rank)</span>
-            </div>
-            <div class="stat-item">
-              <span class="stat-value">3-Tier</span>
-              <span class="stat-label" data-i18n="hero.statStack">API · Web · Mobile</span>
-            </div>
-            <div class="stat-item">
-              <span class="stat-value">4</span>
-              <span class="stat-label" data-i18n="hero.statLangs">Spoken Languages</span>
-            </div>
+            <a href="#contact" class="btn btn-secondary" data-i18n="hero.ctaHire">Start a project</a>
+            <a href="cv.html" target="_blank" rel="noopener" class="text-link" data-i18n="hero.ctaCv">CV ↗</a>
+            <a href="https://github.com/abdelghani0906" target="_blank" rel="noopener noreferrer" class="text-link">GitHub ↗</a>
           </div>
         </div>
 
-        <!-- Developer Terminal / Profile Card -->
-        <div class="hero-visual reveal">
-          <div class="code-card" dir="ltr">
-            <div class="code-card__header">
-              <div class="window-dots" aria-hidden="true">
-                <span></span><span></span><span></span>
-              </div>
-              <span class="code-card__file">developer.config.ts</span>
-              <span class="code-card__status">ONLINE</span>
-            </div>
-            <pre class="code-card__body"><code><span class="tok-kw">export const</span> <span class="tok-var">developer</span> = {
-  <span class="tok-key">name</span>: <span class="tok-str">"Abadelia M. Abdelghani"</span>,
-  <span class="tok-key">university</span>: <span class="tok-str">"University of Genoa, IT"</span>,
-  <span class="tok-key">location</span>: <span class="tok-str">"Genoa, Italy"</span>,
-  <span class="tok-key">services</span>: [
-    <span class="tok-str">"Idea → Website"</span>,
-    <span class="tok-str">"Idea → Mobile App"</span>,
-    <span class="tok-str">"Video Editing"</span>
-  ],
-  <span class="tok-key">coreStack</span>: {
-    <span class="tok-key">backend</span>: [<span class="tok-str">"NestJS"</span>, <span class="tok-str">"Supabase"</span>, <span class="tok-str">"PostGIS"</span>],
-    <span class="tok-key">frontend</span>: [<span class="tok-str">"Next.js"</span>, <span class="tok-str">"React"</span>, <span class="tok-str">"Tailwind"</span>],
-    <span class="tok-key">mobile</span>: [<span class="tok-str">"Flutter"</span>, <span class="tok-str">"Dart"</span>],
-    <span class="tok-key">creative</span>: [<span class="tok-str">"Video Editing"</span>, <span class="tok-str">"C"</span>]
-  },
-  <span class="tok-key">customOrders</span>: <span class="tok-bool">true</span>,
-};</code></pre>
-            <div class="code-card__footer">
-              <span class="chip">React</span>
-              <span class="chip">Supabase</span>
-              <span class="chip">NestJS</span>
-              <span class="chip">Next.js 14</span>
-              <span class="chip">Flutter</span>
-            </div>
+        <!-- Grounded Facts Ledger (no fake code window) -->
+        <aside class="hero-ledger" aria-label="Profile summary">
+          <div class="ledger-row">
+            <span class="ledger-key" data-i18n="ledger.locationKey">Based in</span>
+            <span class="ledger-val" data-i18n="ledger.locationVal">Genoa, Italy</span>
           </div>
-        </div>
+          <div class="ledger-row">
+            <span class="ledger-key" data-i18n="ledger.studyKey">Studying</span>
+            <span class="ledger-val" data-i18n="ledger.studyVal">CS — University of Genoa</span>
+          </div>
+          <div class="ledger-row">
+            <span class="ledger-key" data-i18n="ledger.statusKey">Status</span>
+            <span class="ledger-val ledger-val--accent" data-i18n="ledger.statusVal">Open for freelance work</span>
+          </div>
+          <div class="ledger-row">
+            <span class="ledger-key" data-i18n="ledger.focusKey">Focus</span>
+            <span class="ledger-val" data-i18n="ledger.focusVal">Web · Flutter · APIs · Video</span>
+          </div>
+          <div class="ledger-row">
+            <span class="ledger-key" data-i18n="ledger.langsKey">Languages</span>
+            <span class="ledger-val" data-i18n="ledger.langsVal">AR · KAB · FR · EN (B2)</span>
+          </div>
+          <div class="ledger-row">
+            <span class="ledger-key" data-i18n="ledger.bacKey">Track record</span>
+            <span class="ledger-val" data-i18n="ledger.bacVal">Bac 17.45/20 (1st rank)</span>
+          </div>
+        </aside>
       </div>
     </section>
 
-    <!-- Services Section -->
+    <!-- Services Ledger -->
     <section class="section" id="services">
       <div class="container">
-        <div class="section-header reveal">
-          <span class="section-eyebrow" data-i18n="services.eyebrow">What I Do</span>
-          <h2 class="section-title" data-i18n="services.title">Services for Online &amp; Freelance Work</h2>
-          <p class="section-subtitle" data-i18n="services.subtitle">
-            Clean architecture, clear communication, and reliable delivery from database to user interface.
-          </p>
+        <div class="section-head">
+          <span class="section-index">01</span>
+          <div>
+            <h2 class="section-title" data-i18n="services.title">What I do on demand</h2>
+            <p class="section-subtitle" data-i18n="services.subtitle">
+              You describe what you need. I handle the build, design, and delivery directly — no agency layers.
+            </p>
+          </div>
         </div>
 
-        <div class="services-grid">
-          <article class="service-card reveal">
-            <div class="service-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                <rect x="3" y="4" width="18" height="14" rx="2"></rect>
-                <line x1="8" y1="21" x2="16" y2="21"></line>
-                <line x1="12" y1="18" x2="12" y2="21"></line>
-              </svg>
-            </div>
-            <h3 data-i18n="services.web.title">Web Applications &amp; Dashboards</h3>
+        <div class="services-list">
+          <article class="service-row">
+            <span class="service-num">01</span>
+            <h3 data-i18n="services.web.title">Websites &amp; Admin Panels</h3>
             <p data-i18n="services.web.desc">
-              Responsive websites, landing pages, and admin dashboards built with Next.js, React, TypeScript, and modern CSS.
+              Landing pages, portfolios, and internal dashboards written in Next.js, React, TypeScript, and clean responsive CSS.
             </p>
           </article>
 
-          <article class="service-card reveal">
-            <div class="service-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                <rect x="6" y="2" width="12" height="20" rx="2.5"></rect>
-                <line x1="12" y1="18" x2="12.01" y2="18"></line>
-              </svg>
-            </div>
-            <h3 data-i18n="services.mobile.title">Cross-Platform Mobile Apps</h3>
+          <article class="service-row">
+            <span class="service-num">02</span>
+            <h3 data-i18n="services.mobile.title">Flutter Mobile Apps</h3>
             <p data-i18n="services.mobile.desc">
-              Smooth Android and iOS applications using Flutter &amp; Dart with secure JWT storage, REST integration, and clean state management.
+              Android and iOS apps structured cleanly with Dart, Riverpod, GoRouter, secure JWT storage, and REST API integration.
             </p>
           </article>
 
-          <article class="service-card reveal">
-            <div class="service-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                <ellipse cx="12" cy="5" rx="8" ry="3"></ellipse>
-                <path d="M4 5v6c0 1.66 3.58 3 8 3s8-1.34 8-3V5"></path>
-                <path d="M4 11v6c0 1.66 3.58 3 8 3s8-1.34 8-3v-6"></path>
-              </svg>
-            </div>
-            <h3 data-i18n="services.backend.title">Backend APIs &amp; Real-Time Systems</h3>
+          <article class="service-row">
+            <span class="service-num">03</span>
+            <h3 data-i18n="services.backend.title">APIs &amp; Real-Time Systems</h3>
             <p data-i18n="services.backend.desc">
-              Structured NestJS &amp; Supabase APIs, PostgreSQL/PostGIS geospatial queries, WebSocket live updates, AI integration, and Docker setup.
+              NestJS and Supabase backends, PostgreSQL/PostGIS geolocation queries, live WebSockets, AI endpoints, and Docker setup.
             </p>
           </article>
 
-          <article class="service-card reveal">
-            <div class="service-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                <rect x="2" y="5" width="15" height="14" rx="2"></rect>
-                <polygon points="17 9 22 6 22 18 17 15 17 9"></polygon>
-              </svg>
-            </div>
+          <article class="service-row">
+            <span class="service-num">04</span>
             <h3 data-i18n="services.video.title">Video Editing &amp; Montage</h3>
             <p data-i18n="services.video.desc">
-              Clean, engaging edits for Reels, TikTok, YouTube, and promotional videos—dynamic pacing, transitions, captions, and sound sync.
+              Reels, TikToks, YouTube cuts, and short promos — tight pacing, readable captions, clean transitions, and sound sync.
             </p>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- Projects Section -->
+    <!-- Selected Projects -->
     <section class="section" id="projects">
       <div class="container">
-        <div class="section-header reveal">
-          <span class="section-eyebrow" data-i18n="projects.eyebrow">Selected Work</span>
-          <h2 class="section-title" data-i18n="projects.title">Featured Projects</h2>
-          <p class="section-subtitle" data-i18n="projects.subtitle">
-            Real systems built across backend, web, mobile, and core computer science. Click any project for details.
-          </p>
+        <div class="section-head section-head--split">
+          <div class="section-head__left">
+            <span class="section-index">02</span>
+            <div>
+              <h2 class="section-title" data-i18n="projects.title">Selected work</h2>
+              <p class="section-subtitle" data-i18n="projects.subtitle">
+                Projects I built across full-stack web, mobile, logistics, and systems coursework.
+              </p>
+            </div>
+          </div>
+
+          <div class="filter-bar" role="tablist" aria-label="Filter projects">
+            <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true" data-i18n="projects.filterAll">All</button>
+            <button type="button" class="filter-btn" data-filter="fullstack" role="tab" aria-selected="false" data-i18n="projects.filterFullstack">Full-Stack</button>
+            <button type="button" class="filter-btn" data-filter="mobile" role="tab" aria-selected="false" data-i18n="projects.filterMobile">Mobile</button>
+            <button type="button" class="filter-btn" data-filter="web" role="tab" aria-selected="false" data-i18n="projects.filterWeb">Web</button>
+            <button type="button" class="filter-btn" data-filter="systems" role="tab" aria-selected="false" data-i18n="projects.filterSystems">C / Systems</button>
+          </div>
         </div>
 
-        <div class="filter-bar reveal" role="tablist" aria-label="Filter projects">
-          <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true" data-i18n="projects.filterAll">All</button>
-          <button type="button" class="filter-btn" data-filter="fullstack" role="tab" aria-selected="false" data-i18n="projects.filterFullstack">Full-Stack</button>
-          <button type="button" class="filter-btn" data-filter="mobile" role="tab" aria-selected="false" data-i18n="projects.filterMobile">Mobile</button>
-          <button type="button" class="filter-btn" data-filter="web" role="tab" aria-selected="false" data-i18n="projects.filterWeb">Web UI</button>
-          <button type="button" class="filter-btn" data-filter="systems" role="tab" aria-selected="false" data-i18n="projects.filterSystems">Systems &amp; C</button>
-        </div>
-
-        <div class="projects-grid" id="projects-grid">
-          <!-- Cards rendered dynamically from js/projects.js -->
+        <div class="projects-list" id="projects-grid">
+          <!-- Rendered from js/projects.js -->
         </div>
       </div>
     </section>
 
-    <!-- Skills Section -->
+    <!-- Stack & Languages -->
     <section class="section" id="skills">
       <div class="container">
-        <div class="section-header reveal">
-          <span class="section-eyebrow" data-i18n="skills.eyebrow">Toolbox</span>
-          <h2 class="section-title" data-i18n="skills.title">Skills &amp; Technologies</h2>
-          <p class="section-subtitle" data-i18n="skills.subtitle">
-            Technologies I use to turn ideas into working, maintainable software.
-          </p>
+        <div class="section-head">
+          <span class="section-index">03</span>
+          <div>
+            <h2 class="section-title" data-i18n="skills.title">Tools &amp; languages</h2>
+            <p class="section-subtitle" data-i18n="skills.subtitle">
+              What I actually work with day to day.
+            </p>
+          </div>
         </div>
 
-        <div class="skills-grid">
-          <div class="skill-card reveal">
-            <h3 data-i18n="skills.backend">Backend &amp; Real-Time</h3>
-            <div class="tag-cloud">
-              <span class="skill-tag">NestJS</span>
-              <span class="skill-tag">Supabase</span>
-              <span class="skill-tag">TypeScript</span>
-              <span class="skill-tag">PostgreSQL</span>
-              <span class="skill-tag">PostGIS</span>
-              <span class="skill-tag">TypeORM</span>
-              <span class="skill-tag">Socket.IO</span>
-              <span class="skill-tag">Gemini AI API</span>
-              <span class="skill-tag">JWT / OTP Auth</span>
-              <span class="skill-tag">Swagger</span>
-            </div>
+        <div class="skills-columns">
+          <div class="skill-col">
+            <h3 data-i18n="skills.backend">Backend &amp; Data</h3>
+            <p class="skill-prose">
+              NestJS, Supabase, TypeScript, PostgreSQL, PostGIS, TypeORM, Socket.IO, JWT / OTP Auth, Swagger, Gemini AI API, Docker
+            </p>
           </div>
 
-          <div class="skill-card reveal">
+          <div class="skill-col">
             <h3 data-i18n="skills.frontend">Frontend &amp; Web</h3>
-            <div class="tag-cloud">
-              <span class="skill-tag">Next.js 14</span>
-              <span class="skill-tag">React 18</span>
-              <span class="skill-tag">Vite</span>
-              <span class="skill-tag">HTML5</span>
-              <span class="skill-tag">CSS3</span>
-              <span class="skill-tag">JavaScript</span>
-              <span class="skill-tag">Tailwind CSS</span>
-              <span class="skill-tag">shadcn/ui</span>
-              <span class="skill-tag">Leaflet Maps</span>
-              <span class="skill-tag">Responsive UI</span>
-            </div>
+            <p class="skill-prose">
+              Next.js 14, React 18, Vite, JavaScript, HTML5, CSS3, Tailwind CSS, shadcn/ui, Leaflet Maps, Responsive Design
+            </p>
           </div>
 
-          <div class="skill-card reveal">
-            <h3 data-i18n="skills.mobile">Mobile &amp; Foundations</h3>
-            <div class="tag-cloud">
-              <span class="skill-tag">Flutter</span>
-              <span class="skill-tag">Dart</span>
-              <span class="skill-tag">Riverpod</span>
-              <span class="skill-tag">GoRouter</span>
-              <span class="skill-tag">C Language</span>
-              <span class="skill-tag">Data Structures</span>
-              <span class="skill-tag">Algorithms</span>
-              <span class="skill-tag" data-i18n="skills.videoEditing">Video Editing</span>
-            </div>
+          <div class="skill-col">
+            <h3 data-i18n="skills.mobile">Mobile, C &amp; Media</h3>
+            <p class="skill-prose" data-i18n="skills.mobileList">
+              Flutter, Dart, Riverpod, GoRouter, Secure Storage, C Language, Data Structures, Algorithms, Video Editing &amp; Montage
+            </p>
           </div>
 
-          <div class="skill-card reveal">
-            <h3 data-i18n="skills.languages">Spoken Languages</h3>
+          <div class="skill-col">
+            <h3 data-i18n="skills.languages">Spoken languages</h3>
             <div class="lang-list">
               <div class="lang-row">
                 <span data-i18n="skills.langArabic">Arabic</span>
-                <span class="level-badge" data-i18n="skills.levelNative">Native</span>
+                <span class="level-text" data-i18n="skills.levelNative">Native</span>
               </div>
               <div class="lang-row">
                 <span data-i18n="skills.langKabyle">Kabyle</span>
-                <span class="level-badge" data-i18n="skills.levelNative">Native</span>
+                <span class="level-text" data-i18n="skills.levelNative">Native</span>
               </div>
               <div class="lang-row">
                 <span data-i18n="skills.langFrench">French</span>
-                <span class="level-badge" data-i18n="skills.levelFluent">Fluent</span>
+                <span class="level-text" data-i18n="skills.levelFluent">Fluent</span>
               </div>
               <div class="lang-row">
                 <span data-i18n="skills.langEnglish">English</span>
-                <span class="level-badge" data-i18n="skills.levelB2">Upper-Intermediate (B2)</span>
+                <span class="level-text" data-i18n="skills.levelB2">Upper-Intermediate (B2)</span>
               </div>
             </div>
           </div>
@@ -392,156 +295,142 @@
       </div>
     </section>
 
-    <!-- About & Education Section -->
+    <!-- About & Education -->
     <section class="section" id="about">
-      <div class="container about-grid">
-        <div class="about-copy reveal">
-          <span class="section-eyebrow" data-i18n="about.eyebrow">Background</span>
-          <h2 class="section-title" data-i18n="about.title">About Me</h2>
-          <p data-i18n="about.p1">
-            I'm Abadelia Mohammed Abdelghani, a computer science engineering student at ESTIN (Béjaïa, Algeria). I love solving practical problems through clean code—whether it's designing a real-time dispatch API, building a smooth Flutter interface, or writing efficient algorithms in C.
-          </p>
-          <p data-i18n="about.p2">
-            I value scientific rigor, autonomy, and clear communication. I'm now open to remote freelance missions and collaborations with startups, businesses, and international teams.
-          </p>
-          <div class="trait-list">
-            <span class="trait-pill" data-i18n="about.trait1">Scientific Rigor</span>
-            <span class="trait-pill" data-i18n="about.trait2">Fast Learner</span>
-            <span class="trait-pill" data-i18n="about.trait3">Problem Solver</span>
-            <span class="trait-pill" data-i18n="about.trait4">Remote Ready</span>
+      <div class="container">
+        <div class="section-head">
+          <span class="section-index">04</span>
+          <div>
+            <h2 class="section-title" data-i18n="about.title">About</h2>
           </div>
         </div>
 
-        <div class="timeline reveal">
-          <div class="timeline-item">
-            <span class="timeline-date" data-i18n="about.edu0Date">Present</span>
-            <h3 data-i18n="about.edu0Title">University Studies in Computer Science</h3>
-            <p class="timeline-place" data-i18n="about.edu0Place">University of Genoa (Università di Genova), Italy</p>
-            <p class="timeline-desc" data-i18n="about.edu0Desc">Living in Genoa and pursuing computer science while building custom web, mobile, and media projects online.</p>
+        <div class="about-layout">
+          <div class="about-copy">
+            <p data-i18n="about.p1">
+              I'm Abadelia Mohammed Abdelghani, originally from Algeria and currently living in Genoa, Italy while studying Computer Science at the University of Genoa. Most of my time goes into building web platforms, Flutter apps, and backend services from scratch.
+            </p>
+            <p data-i18n="about.p2">
+              I also take on video editing work for short-form and promotional content. I like straightforward briefs, honest timelines, and shipping software that people actually use.
+            </p>
           </div>
 
-          <div class="timeline-item">
-            <span class="timeline-date" data-i18n="about.edu1Date">2024 — 2026</span>
-            <h3 data-i18n="about.edu1Title">Preparatory Class in Computer Science</h3>
-            <p class="timeline-place" data-i18n="about.edu1Place">ESTIN — Higher School of Industrial Technology, Béjaïa</p>
-            <p class="timeline-desc" data-i18n="about.edu1Desc">Focused on C programming, algorithms, data structures, and engineering fundamentals.</p>
-          </div>
+          <div class="edu-list">
+            <div class="edu-row">
+              <span class="edu-date" data-i18n="about.edu0Date">Present</span>
+              <div>
+                <h3 data-i18n="about.edu0Title">Computer Science</h3>
+                <p class="edu-place" data-i18n="about.edu0Place">University of Genoa (Università di Genova), Italy</p>
+              </div>
+            </div>
 
-          <div class="timeline-item">
-            <span class="timeline-date">2023</span>
-            <h3 data-i18n="about.edu2Title">Baccalaureate in Mathematics &amp; Technology</h3>
-            <p class="timeline-place" data-i18n="about.edu2Place">Lycée Morsli Abdellah, Ténès</p>
-            <p class="timeline-desc" data-i18n="about.edu2Desc">Highest Honors (17.45/20) — Ranked 1st in class and municipality.</p>
-          </div>
+            <div class="edu-row">
+              <span class="edu-date">2024 — 2026</span>
+              <div>
+                <h3 data-i18n="about.edu1Title">Preparatory Class in Computer Science</h3>
+                <p class="edu-place" data-i18n="about.edu1Place">ESTIN — Béjaïa, Algeria</p>
+              </div>
+            </div>
 
-          <div class="timeline-item">
-            <span class="timeline-date">2023</span>
-            <h3 data-i18n="about.edu3Title">Diploma in Office Automation &amp; Programming</h3>
-            <p class="timeline-place" data-i18n="about.edu3Place">Private Training Institute</p>
-            <p class="timeline-desc" data-i18n="about.edu3Desc">Microsoft Office suite and core programming foundations.</p>
+            <div class="edu-row">
+              <span class="edu-date">2023</span>
+              <div>
+                <h3 data-i18n="about.edu2Title">Baccalaureate, Math &amp; Technology</h3>
+                <p class="edu-place" data-i18n="about.edu2Place">Lycée Morsli Abdellah, Ténès — 17.45/20 (1st rank)</p>
+              </div>
+            </div>
+
+            <div class="edu-row">
+              <span class="edu-date">2023</span>
+              <div>
+                <h3 data-i18n="about.edu3Title">Diploma in Office Automation &amp; Programming</h3>
+                <p class="edu-place" data-i18n="about.edu3Place">Private Training Institute</p>
+              </div>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Contact Section -->
+    <!-- Contact -->
     <section class="section" id="contact">
-      <div class="container contact-grid">
-        <div class="contact-info reveal">
-          <span class="section-eyebrow" data-i18n="contact.eyebrow">Get In Touch</span>
-          <h2 class="section-title" data-i18n="contact.title">Have a project in mind?</h2>
-          <p class="contact-desc" data-i18n="contact.subtitle">
-            Send me a message about your website, mobile app, or backend idea. I'm available for freelance projects worldwide.
-          </p>
-
-          <div class="contact-cards">
-            <div class="contact-card">
-              <div class="contact-card__icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                  <rect x="2" y="4" width="20" height="16" rx="2"></rect>
-                  <path d="m22 7-10 6L2 7"></path>
-                </svg>
-              </div>
-              <div class="contact-card__meta">
-                <span class="contact-label" data-i18n="contact.emailLabel">Email</span>
-                <a href="mailto:abdelghaniabadelia@yahoo.com" id="contact-email">abdelghaniabadelia@yahoo.com</a>
-              </div>
-              <button type="button" class="copy-btn" id="copy-email-btn" data-i18n="contact.copy">Copy</button>
-            </div>
-
-            <div class="contact-card">
-              <div class="contact-card__icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
-                </svg>
-              </div>
-              <div class="contact-card__meta">
-                <span class="contact-label" data-i18n="contact.phoneLabel">Phone / WhatsApp</span>
-                <a href="tel:+393931312199" dir="ltr">+39 393 131 2199</a>
-              </div>
-              <a href="https://wa.me/393931312199" target="_blank" rel="noopener" class="copy-btn" data-i18n="contact.chat">Chat</a>
-            </div>
-
-            <div class="contact-card">
-              <div class="contact-card__icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="currentColor">
-                  <path d="M12 .5a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58v-2.04c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.33-1.76-1.33-1.76-1.09-.75.08-.73.08-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.84 2.81 1.31 3.49 1 .11-.78.42-1.31.76-1.61-2.66-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6.01 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.62-5.48 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.69.82.58A12 12 0 0 0 12 .5z"></path>
-                </svg>
-              </div>
-              <div class="contact-card__meta">
-                <span class="contact-label">GitHub</span>
-                <a href="https://github.com/abdelghani0906" target="_blank" rel="noopener noreferrer" dir="ltr">github.com/abdelghani0906</a>
-              </div>
-              <a href="https://github.com/abdelghani0906" target="_blank" rel="noopener noreferrer" class="copy-btn" data-i18n="contact.visit">Visit</a>
-            </div>
-
-            <div class="contact-card">
-              <div class="contact-card__icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
-                  <circle cx="12" cy="10" r="3"></circle>
-                </svg>
-              </div>
-              <div class="contact-card__meta">
-                <span class="contact-label" data-i18n="contact.locationLabel">Location</span>
-                <span data-i18n="contact.locationValue">Genoa, Italy · Remote Worldwide</span>
-              </div>
-            </div>
+      <div class="container">
+        <div class="section-head">
+          <span class="section-index">05</span>
+          <div>
+            <h2 class="section-title" data-i18n="contact.title">Get in touch</h2>
+            <p class="section-subtitle" data-i18n="contact.subtitle">
+              Send a short note about your website, app, API, or video edit. I usually reply the same day.
+            </p>
           </div>
         </div>
 
-        <form class="contact-form reveal" id="contact-form">
-          <div class="form-group">
-            <label for="sender-name" data-i18n="contact.formName">Your Name</label>
-            <input type="text" id="sender-name" name="name" required data-i18n-placeholder="contact.formNamePh" placeholder="John Doe" />
+        <div class="contact-layout">
+          <div class="contact-details">
+            <div class="contact-row">
+              <span class="contact-label" data-i18n="contact.emailLabel">Email</span>
+              <div class="contact-value-wrap">
+                <a href="mailto:abdelghaniabadelia@yahoo.com" id="contact-email">abdelghaniabadelia@yahoo.com</a>
+                <button type="button" class="inline-action" id="copy-email-btn" data-i18n="contact.copy">Copy</button>
+              </div>
+            </div>
+
+            <div class="contact-row">
+              <span class="contact-label" data-i18n="contact.phoneLabel">Phone / WhatsApp</span>
+              <div class="contact-value-wrap">
+                <a href="tel:+393931312199" dir="ltr">+39 393 131 2199</a>
+                <a href="https://wa.me/393931312199" target="_blank" rel="noopener" class="inline-action" data-i18n="contact.chat">WhatsApp</a>
+              </div>
+            </div>
+
+            <div class="contact-row">
+              <span class="contact-label">GitHub</span>
+              <div class="contact-value-wrap">
+                <a href="https://github.com/abdelghani0906" target="_blank" rel="noopener noreferrer" dir="ltr">github.com/abdelghani0906</a>
+                <a href="https://github.com/abdelghani0906" target="_blank" rel="noopener noreferrer" class="inline-action" data-i18n="contact.visit">Open</a>
+              </div>
+            </div>
+
+            <div class="contact-row">
+              <span class="contact-label" data-i18n="contact.locationLabel">Location</span>
+              <div class="contact-value-wrap">
+                <span data-i18n="contact.locationValue">Genoa, Italy · Remote worldwide</span>
+              </div>
+            </div>
           </div>
 
-          <div class="form-group">
-            <label for="sender-email" data-i18n="contact.formEmail">Your Email</label>
-            <input type="email" id="sender-email" name="email" required placeholder="you@example.com" />
-          </div>
+          <form class="contact-form" id="contact-form">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="sender-name" data-i18n="contact.formName">Name</label>
+                <input type="text" id="sender-name" name="name" required data-i18n-placeholder="contact.formNamePh" placeholder="Your name" />
+              </div>
 
-          <div class="form-group">
-            <label for="sender-subject" data-i18n="contact.formSubject">Project Type</label>
-            <input type="text" id="sender-subject" name="subject" required data-i18n-placeholder="contact.formSubjectPh" placeholder="Web app, Flutter app, API..." />
-          </div>
+              <div class="form-group">
+                <label for="sender-email" data-i18n="contact.formEmail">Email</label>
+                <input type="email" id="sender-email" name="email" required placeholder="you@domain.com" />
+              </div>
+            </div>
 
-          <div class="form-group">
-            <label for="sender-message" data-i18n="contact.formMessage">Message</label>
-            <textarea id="sender-message" name="message" rows="4" required data-i18n-placeholder="contact.formMessagePh" placeholder="Tell me about your project, timeline, and goals..."></textarea>
-          </div>
+            <div class="form-group">
+              <label for="sender-subject" data-i18n="contact.formSubject">What do you need?</label>
+              <input type="text" id="sender-subject" name="subject" required data-i18n-placeholder="contact.formSubjectPh" placeholder="Website, Flutter app, API, video edit..." />
+            </div>
 
-          <button type="submit" class="btn btn-primary btn-full">
-            <span data-i18n="contact.formSubmit">Send Message</span>
-            <svg class="icon icon-sm rtl-flip" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-              <line x1="22" y1="2" x2="11" y2="13"></line>
-              <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
-            </svg>
-          </button>
-          <p class="form-hint" data-i18n="contact.formHint">
-            Opens your email app pre-filled so your message goes directly to my inbox.
-          </p>
-        </form>
+            <div class="form-group">
+              <label for="sender-message" data-i18n="contact.formMessage">Brief</label>
+              <textarea id="sender-message" name="message" rows="4" required data-i18n-placeholder="contact.formMessagePh" placeholder="Scope, deadline, references if you have any..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary">
+              <span data-i18n="contact.formSubmit">Send message</span>
+              <span class="arrow rtl-flip" aria-hidden="true">→</span>
+            </button>
+            <p class="form-hint" data-i18n="contact.formHint">
+              Opens your email client pre-filled — no third-party tracker.
+            </p>
+          </form>
+        </div>
       </div>
     </section>
   </main>
@@ -549,13 +438,11 @@
   <!-- Footer -->
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p>
-        &copy; <span id="year">2026</span> Ghani Abadelia.
-        <span data-i18n="footer.rights">Built with clean code &amp; attention to detail.</span>
-      </p>
+      <p>&copy; <span id="year">2026</span> Mohammed Abdelghani Abadelia — <span data-i18n="footer.rights">Genoa, Italy.</span></p>
       <div class="footer-links">
+        <a href="cv.html" target="_blank" rel="noopener">CV</a>
         <a href="https://github.com/abdelghani0906" target="_blank" rel="noopener noreferrer">GitHub</a>
-        <a href="#top" data-i18n="footer.top">Back to top</a>
+        <a href="#top" data-i18n="footer.top">Top ↑</a>
       </div>
     </div>
   </footer>
@@ -564,7 +451,7 @@
   <div class="modal-backdrop" id="project-modal" hidden>
     <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modal-title">
       <button type="button" class="modal-close" id="modal-close" aria-label="Close project details">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
           <line x1="18" y1="6" x2="6" y2="18"></line>
           <line x1="6" y1="6" x2="18" y2="18"></line>
         </svg>
@@ -573,7 +460,7 @@
     </div>
   </div>
 
-  <!-- Toast Notification -->
+  <!-- Toast -->
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
   <script src="js/translations.js"></script>
