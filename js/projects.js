@@ -10,7 +10,7 @@ window.PORTFOLIO_PROJECTS = [
     featured: true,
     themeClass: "project-media--crimson",
     year: "2026",
-    repoUrl: "https://github.com/melissa-a-bit/Blood_Connect_Algerie",
+    repoUrl: "https://github.com/abdelghani0906/Blood-Connect-Algeria",
     tags: ["React 18", "TypeScript", "Vite", "Supabase", "Leaflet Maps", "Gemini AI", "Tailwind CSS", "shadcn/ui"],
     diagram: [
       { label: "React + Leaflet", alt: false },
