@@ -68,7 +68,7 @@ window.PORTFOLIO_TRANSLATIONS = {
       sourceBtn: "Request Code / Demo",
       addTitle: "Have an idea? Let's build it next",
       addDesc:
-        "Send me your website, mobile app, or video editing request — or add new projects directly in portfolio/js/projects.js.",
+        "Tell me about your website, mobile app, or video editing request and I will bring it to life on demand.",
       closeLabel: "Close",
     },
     skills: {
@@ -214,7 +214,7 @@ window.PORTFOLIO_TRANSLATIONS = {
       sourceBtn: "Demander le code / démo",
       addTitle: "Une idée ? Construisons-la ensemble",
       addDesc:
-        "Envoyez-moi votre besoin en site web, app mobile ou montage vidéo — ou ajoutez de nouveaux projets dans portfolio/js/projects.js.",
+        "Parlez-moi de votre site web, application mobile ou montage vidéo et je le réalise sur commande.",
       closeLabel: "Fermer",
     },
     skills: {
@@ -360,7 +360,7 @@ window.PORTFOLIO_TRANSLATIONS = {
       sourceBtn: "Richiedi codice / demo",
       addTitle: "Hai un'idea? Costruiamola insieme",
       addDesc:
-        "Inviami la tua richiesta per un sito, un'app mobile o un montaggio video — oppure aggiungi nuovi progetti in portfolio/js/projects.js.",
+        "Raccontami la tua idea per un sito web, app mobile o montaggio video e la realizzo su commissione.",
       closeLabel: "Chiudi",
     },
     skills: {
@@ -506,7 +506,7 @@ window.PORTFOLIO_TRANSLATIONS = {
       sourceBtn: "طلب الكود / عرض تجريبي",
       addTitle: "لديك فكرة؟ لنبنِها معاً",
       addDesc:
-        "أرسل لي طلبك لموقع ويب أو تطبيق موبايل أو مونتاج فيديو — أو أضف مشاريعك الجديدة مباشرة في portfolio/js/projects.js.",
+        "أخبرني بفكرة موقعك أو تطبيقك أو الفيديو الذي تريده وسأنفّذها لك حسب الطلب.",
       closeLabel: "إغلاق",
     },
     skills: {

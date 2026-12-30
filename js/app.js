@@ -170,9 +170,10 @@
       projectsGrid.appendChild(card);
     });
 
-    // Subtle editable hint card when viewing "all"
+    // Clickable CTA card when viewing "all"
     if (currentFilter === "all") {
-      const addCard = document.createElement("article");
+      const addCard = document.createElement("a");
+      addCard.href = "#contact";
       addCard.className = "project-card project-card--add";
       addCard.innerHTML = `
         <div class="service-icon" aria-hidden="true">
@@ -183,7 +184,20 @@
         </div>
         <h3>${getTranslation(currentLang, "projects.addTitle")}</h3>
         <p>${getTranslation(currentLang, "projects.addDesc")}</p>
+        <span class="btn btn-primary project-card__cta">
+          <span>${getTranslation(currentLang, "hero.ctaHire")}</span>
+          <svg class="icon icon-sm rtl-flip" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <line x1="5" y1="12" x2="19" y2="12"></line>
+            <polyline points="12 5 19 12 12 19"></polyline>
+          </svg>
+        </span>
       `;
+      addCard.addEventListener("click", () => {
+        const nameInput = document.getElementById("sender-name");
+        if (nameInput) {
+          setTimeout(() => nameInput.focus({ preventScroll: true }), 450);
+        }
+      });
       projectsGrid.appendChild(addCard);
     }
   }

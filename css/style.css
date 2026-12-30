@@ -962,18 +962,27 @@ html[lang="ar"] .section-eyebrow {
   align-items: center;
   justify-content: center;
   text-align: center;
-  padding: 2rem;
-  gap: 0.55rem;
+  padding: 2.25rem 2rem;
+  gap: 0.65rem;
+  cursor: pointer;
+}
+
+.project-card--add .service-icon {
+  margin-bottom: 0.25rem;
 }
 
 .project-card--add h3 {
-  font-size: 1.08rem;
+  font-size: 1.15rem;
 }
 
 .project-card--add p {
-  font-size: 0.9rem;
+  font-size: 0.94rem;
   color: var(--text-muted);
-  max-width: 340px;
+  max-width: 440px;
+}
+
+.project-card__cta {
+  margin-top: 0.55rem;
 }
 
 /* ─────────────────────────────────────────────────────────
